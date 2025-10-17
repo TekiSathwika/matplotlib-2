@@ -1,0 +1,8 @@
+import matplotlib.pyplot as plt
+x=[1,2,3,4,5]
+y=[5,15,10,25,20]
+plt.plot(x,y,'bs--')
+plt.title("Line Plot with markers and styles")
+plt.xlabel("Days")
+plt.ylabel("sales")
+plt.show()
